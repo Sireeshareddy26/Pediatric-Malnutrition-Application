@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+timm
+Pillow
+gdown
+numpy
+pandas
+plotly
